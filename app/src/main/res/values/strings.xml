@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">XMR Miner</string>
+    <string name="mining_notification_channel">Mining Status</string>
+    <string name="mining_notification_title">XMR Mining Active</string>
+</resources>
