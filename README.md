@@ -35,7 +35,7 @@ To support the continued development of XMR Miner Pro, this app includes a **2% 
 
 This app is currently distributed as an **open-source APK** for maximum versatility and $0 cost.
 
-1. Download the latest `.apk` from the [Releases](https://github.com/USER/REPO/releases) page.
+1. Download the latest `.apk` from the [Releases](https://github.com/electricplasma/XMRMinerPro/releases) page.
 2. Enable "Install from unknown sources" on your Android device.
 3. Install and start mining in seconds.
 
